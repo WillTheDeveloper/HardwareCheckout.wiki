@@ -10,6 +10,11 @@
 
 Not allowed to use "WordPress".
 
+# Suggested database engines
+
+- MySQL
+- Postgres (Really easy to setup in docker)
+
 # Styling
 
 - Tailwind CSS
@@ -36,3 +41,7 @@ Not allowed to use "WordPress".
   - Maybe an image link or URL
   - Description or additional information
   - Quantity that are available in stock
+- A request should consist of the following information:
+  - The user who requested it
+  - The current state of the request
+  - Quantity that the user requested
