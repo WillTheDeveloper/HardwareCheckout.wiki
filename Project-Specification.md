@@ -8,6 +8,13 @@
 - Redwood JS
 - Ruby on rails
 
+# Suggested tools
+
+- Docker
+- Jetbrains IDE
+  - Suggested plugins:
+    - Laravel IDEA
+
 Not allowed to use "WordPress".
 
 # Suggested database engines
@@ -15,7 +22,7 @@ Not allowed to use "WordPress".
 - MySQL
 - Postgres (Really easy to setup in docker)
 
-# Styling
+# Suggested styling
 
 - Tailwind CSS
 
