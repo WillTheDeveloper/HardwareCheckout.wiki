@@ -4,23 +4,33 @@
 
 # Suggested frameworks
 
-- Laravel
-- Redwood JS
-- Ruby on rails
+- Laravel (Full Stack)
+- Redwood JS (Full Stack)
+- Ruby on rails (Full Stack)
+- VueJS and any preferred backend (Front end)
+- React (Front end)
+
+Not allowed to use "WordPress".
 
 # Suggested tools
 
 - Docker
-- Jetbrains IDE
+- Jetbrains IDE (Changes depending on the framework language)
+  - PhpStorm (Laravel)
+  - IntelliJ (RedwoodJS, VueJS)
+  - RubyMine (Ruby on Rails)
+  - Visual Studio Code (Bad debugging compared to jetbrains)
   - Suggested plugins:
     - Laravel IDEA
-
-Not allowed to use "WordPress".
+  - Tools for database management:
+    - DataGrip (Part of jetbrains suite)
+    - TablePlus
 
 # Suggested database engines
 
 - MySQL
-- Postgres (Really easy to setup in docker)
+- Postgres (Really easy to set up in docker)
+- SQLite
 
 # Suggested styling
 
@@ -31,7 +41,7 @@ Not allowed to use "WordPress".
 - Authentication system or some way to identify each user's request.
 - Way to register and login.
 - Area to view all the available inventory.
-- Area to view all of the currently authenticated user's requests.
+- Area to view all the currently authenticated user's requests.
 - Administrators area to do the following:
   - Manage all users requests
   - Manage the inventory
