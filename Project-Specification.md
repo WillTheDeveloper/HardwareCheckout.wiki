@@ -41,11 +41,18 @@ Not allowed to use "WordPress".
 - Authentication system or some way to identify each user's request.
 - Way to register and login.
 - Area to view all the available inventory.
+  - A quantity count should be included to indicate available stock.
+  - This number should decrease when requests are made and are made active.
 - Area to view all the currently authenticated user's requests.
 - Administrators area to do the following:
   - Manage all users requests
   - Manage the inventory
   - Manage the categories that are on the site
+- Normal users should be able to do the following:
+  - See all inventory
+  - See their own requests
+  - Be able to make requests for any available items
+  - Track the current status of their requests
 - Each inventory item should have several states when a request is made:
   - Active: The user has collected the items
   - Pending: The request is pending approval
@@ -58,7 +65,17 @@ Not allowed to use "WordPress".
   - Maybe an image link or URL
   - Description or additional information
   - Quantity that are available in stock
+  - An associated category
 - A request should consist of the following information:
   - The user who requested it
   - The current state of the request
   - Quantity that the user requested
+- There should be some kind of category system
+- An interface to view user details
+  - User details (not ID)
+  - A list of items they have requested
+- Categories
+  - Should be able to create and delete them
+  - Can only delete them if there is no associated data to them
+  - If it does have associated data, the data must be reassigned to another category in bulk or deleted in bulk before actions can be taken on the category.
+  - Obviously you can rename them.
