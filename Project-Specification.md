@@ -1,6 +1,6 @@
 # Overview
 
-*wip*
+The concept and idea behind hardware checkout is that it is sort of like a library for books except it is for hardware with a few more bells and whistles because it is so cool.
 
 # Suggested frameworks
 
